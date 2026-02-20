@@ -10,5 +10,12 @@ function getComputerChoice(){
     }
 }
 
+function getHumanChoice() {
+    let choice = prompt("Choose between 'rock', 'paper' or 'scissors'.")
+    choice = choice.toLowerCase();
+    return choice;
+}
+
 // Testing
 console.log(getComputerChoice());
+console.log(getHumanChoice());
