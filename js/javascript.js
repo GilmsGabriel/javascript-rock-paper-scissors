@@ -52,11 +52,20 @@ function playRound(humanChoice, computerChoice) {
     }
 }
 
-// Testing
-const humanChoice = getHumanChoice();
-const computerChoice = getComputerChoice();
-console.log(`Human Score: ${humanScore}`);
-console.log(`Computer Score: ${computerScore}`);
+function playGame(){    
+    for (let index = 0; index < 5; index++) {
+        const humanChoice = getHumanChoice();
+        const computerChoice = getComputerChoice();
+        playRound(humanChoice, computerChoice);        
 
-console.log(`H: ${humanChoice} | C: ${computerChoice}`);
-playRound(humanChoice, computerChoice);
+        console.log(`Human Score: ${humanScore}`);
+        console.log(`Computer Score: ${computerScore}`);
+    }    
+}
+
+playGame();
+
+// Testing
+
+
+
