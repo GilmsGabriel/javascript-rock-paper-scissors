@@ -1,5 +1,8 @@
+const humanScore = 0;
+const computerScore = 0;
+
 function getComputerChoice(){
-    let choice = Math.floor(Math.random() * 3);
+    const choice = Math.floor(Math.random() * 3);
     switch (choice) {
         case 0:
             return "rock";
@@ -11,8 +14,7 @@ function getComputerChoice(){
 }
 
 function getHumanChoice() {
-    let choice = prompt("Choose between 'rock', 'paper' or 'scissors'.")
-    choice = choice.toLowerCase();
+    const choice = prompt("Choose between 'rock', 'paper' or 'scissors'.").toLowerCase();
     return choice;
 }
 
