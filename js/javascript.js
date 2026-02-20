@@ -18,6 +18,45 @@ function getHumanChoice() {
     return choice;
 }
 
+function playRound(humanChoice, computerChoice) {
+    if(humanChoice === 'rock'){
+        if(computerChoice === 'paper'){
+            alert("You lost! Paper beats Rock");
+            computerScore++;
+        } else if(computerChoice === 'scissors'){
+            alert("You win! Rock beats scissors");
+            humanScore++;
+        } else {
+            alert("It's a draw!");
+        }
+    } else if (humanChoice === 'paper') {
+        if(computerChoice === 'scissors'){
+            alert("You lost! Scissors beats Paper");
+            computerScore++;
+        } else if(computerChoice === 'rock'){
+            alert("You win! Paper beats Rock");
+            humanScore++;
+        } else {
+            alert("It's a draw!");
+        }
+    } else if (humanChoice === 'scissors') {
+        if(computerChoice === 'rock'){
+            alert("You lost! Rock beats scissors");
+            computerScore++;
+        } else if(computerChoice === 'paper'){
+            alert("You win! Scissors beats paper");
+            humanScore++;
+        } else {
+            alert("It's a draw!");
+        }
+    }
+}
+
 // Testing
-console.log(getComputerChoice());
-console.log(getHumanChoice());
+const humanChoice = getHumanChoice();
+const computerChoice = getComputerChoice();
+console.log(`Human Score: ${humanScore}`);
+console.log(`Computer Score: ${computerScore}`);
+
+console.log(`H: ${humanChoice} | C: ${computerChoice}`);
+playRound(humanChoice, computerChoice);
